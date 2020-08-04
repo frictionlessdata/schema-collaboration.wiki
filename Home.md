@@ -4,16 +4,24 @@ This is not the documentation of the project (it will be in https://github.com/f
 
 # Log
 ## Day 1 (04/08/2020)
-Setting up the basic Django project and basic infrastructure.
+Setting up the basic Django project, basic infrastructure, datapackage-ui packaging.
 
 In order to have an accessible installation for demos (or for myself) I've chosen to use the free Beginner account on Python Anywhere. Another free option was Heroku but Python Anywhere doesn't require any specific tooling and seems closer to a standard system.
 
 Fun enough: I started working on schema-collaboration the day that Django 3.1 has been released.
 
 DONE:
- * Create the Django project, setup Pycharm, create a quick homepage with Bootstrap4
- * Get familiar with Python Anywhere deployments: how to pass environment variables that changes between dev and Python Anywhere, Git version display, static files, etc.
+ * Created the Django project, setup PyCharm, create a quick homepage with Bootstrap4
+ * Got familiar with Python Anywhere deployments: how to pass environment variables that changes between dev and Python Anywhere, Git version display, static files, etc.
  * See the application deployed on https://carles.eu.pythonanywhere.com/
+ * Importantly: forked datapackage-ui Frictionless Data repository into my repository, added a gitsubmodule in the schema-collaboration project, now I can package datapackage-ui and serve the new modified code. This is the beginning to "connect" datapackage-ui with the backend
+
+TODO:
+Next time working on this project I'll do what's describe below: nothing much in isolation but a step needed to integrate datapackage-ui in schema-collaboration:
+
+ * Install django-rest-framework and generate API endpoints for datapackage-ui to connect to (instead of offering the JSON file to download for the user will push it into the server)
+ * Tweak datapackage-ui to push files to the server
+ * Server side: save the file probably in the Django media area (or object storage minio? file system for now might be easier)
 
 # Pending infrastructure
 Some tasks to be done soon:
