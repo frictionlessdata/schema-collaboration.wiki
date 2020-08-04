@@ -14,4 +14,5 @@ cd datapackage-ui
 npm ci
 npm run build	# This will leave in dist/ the output
 npm run dev 	# This will build and execute a browser with the changes
+npm run test	# Execute unit tests
 ```
