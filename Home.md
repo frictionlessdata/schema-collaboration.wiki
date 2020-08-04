@@ -2,7 +2,8 @@ This Wiki is to document the progress of one of the Tool Fund 2020 Schema Collab
 
 This is not the documentation of the project (it will be in https://github.com/frictionlessdata/schema-collaboration/documentation) but notes on how the project is progressing, what's done, what's next.
 
-# Day 1 (04/08/2020)
+# Log
+## Day 1 (04/08/2020)
 Setting up the basic Django project and basic infrastructure.
 
 In order to have an accessible installation for demos (or for myself) I've chosen to use the free Beginner account on Python Anywhere. Another free option was Heroku but Python Anywhere doesn't require any specific tooling and seems closer to a standard system.
