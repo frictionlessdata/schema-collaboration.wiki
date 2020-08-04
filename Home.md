@@ -10,13 +10,14 @@ In order to have an accessible installation for demos (or for myself) I've chose
 
 Fun enough: I started working on schema-collaboration the day that Django 3.1 has been released.
 
-DONE:
+**DONE:**
  * Created the Django project, setup PyCharm, create a quick homepage with Bootstrap4
  * Got familiar with Python Anywhere deployments: how to pass environment variables that changes between dev and Python Anywhere, Git version display, static files, etc.
  * See the application deployed on https://carles.eu.pythonanywhere.com/
  * Importantly: forked datapackage-ui Frictionless Data repository into my repository, added a gitsubmodule in the schema-collaboration project, now I can package datapackage-ui and serve the new modified code. This is the beginning to "connect" datapackage-ui with the backend
 
-TODO:
+**TODO:**
+
 Next time working on this project I'll do what's describe below: nothing much in isolation but a step needed to integrate datapackage-ui in schema-collaboration:
 
  * Install django-rest-framework and generate API endpoints for datapackage-ui to connect to (instead of offering the JSON file to download for the user will push it into the server)
