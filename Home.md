@@ -28,7 +28,9 @@ Next time working on this project I'll do what's describe below: nothing much in
 DONE:
  * Setup django-rest-framework initial endpoint to receive files. Tested with `curl -v -X POST -H 'Content-Disposition: attachment; filename="filename.jpg"' 'http://localhost:8000/api/upload/' --data @path_to_a_file`
  * django-rest-framework endpoint to save the received (already from datapackage-ui) data into a file in the file server
- * Created a basic model, admin, list of schemas in order to soon (next) insert "saved" schemas in the database and list them / visualize them
+ * Created a basic model (database structure), admin (simple Django UI to see records), list of schemas view (HTML with datatables, highlight, etc) in order to insert "saved" schemas in the database and list them / visualize them
+ * Change the view that receive the schema and instead of dumping into the file system it adds it into the database
+ * Add a view to display the schema (in the browser, as JSON, or as raw with the content-type application/JSON). This view will be the one used by datapackage-ui to fetch the style
 
 # Pending infrastructure
 Some tasks to be done soon:
