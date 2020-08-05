@@ -25,16 +25,21 @@ Next time working on this project I'll do what's describe below: nothing much in
  * Server side: save the file probably in the Django media area (or object storage minio? file system for now might be easier)
 
 ## Day 2 (05/08/2020)
-DONE:
+**DONE:**
  * Setup django-rest-framework initial endpoint to receive files. Tested with `curl -v -X POST -H 'Content-Disposition: attachment; filename="filename.jpg"' 'http://localhost:8000/api/upload/' --data @path_to_a_file`
  * django-rest-framework endpoint to save the received (already from datapackage-ui) data into a file in the file server
+ * Setup Mysql/Mariadb both in dev and in Ptyhon Anywhere (see variables used in settings.py)
  * Created a basic model (database structure), admin (simple Django UI to see records), list of schemas view (HTML with datatables, highlight, etc) in order to insert "saved" schemas in the database and list them / visualize them
  * Change the view that receive the schema and instead of dumping into the file system it adds it into the database
  * Add a view to display the schema (in the browser, as JSON, or as raw with the content-type application/JSON). This view will be the one used by datapackage-ui to fetch the style
+
+**TODO:**
+
+Next time working on this project (planned 11/08/2020):
+ * It would be really good if I could make that a request like: http://127.0.0.1:8000/static/datapackage-ui/index.html?uuid=testtest makes datapackage-ui to fetch the schema from the recently added "raw get of schema". This might need investigation on how the React components work
+ * Setup unit tests runner
 
 # Pending infrastructure
 Some tasks to be done soon:
  * Setup unit tests
  * Setup Github Actions to execute the unit tests + badges for code coverage
- * Setup local Mariadb/Mysql for the application
- * Setup Python Anywhere Mariadb/Mysql
