@@ -23,6 +23,12 @@ Next time working on this project I'll do what's describe below: nothing much in
  * Tweak datapackage-ui to push files to the server
  * Server side: save the file probably in the Django media area (or object storage minio? file system for now might be easier)
 
+## Day 2 (05/08/2020)
+DONE:
+ * Setup django-rest-framework initial endpoint to receive files. Tested with `curl -v -X POST -H 'Content-Disposition: attachment; filename="filename.jpg"' 'http://localhost:8000/api/upload/' --data @path_to_a_file`
+ * django-rest-framework endpoint to save the received (already from datapackage-ui) data into a file in the file server
+ * Created a basic model, admin, list of schemas in order to soon (next) insert "saved" schemas in the database and list them / visualize them
+
 # Pending infrastructure
 Some tasks to be done soon:
  * Setup unit tests
