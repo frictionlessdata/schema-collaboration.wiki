@@ -44,6 +44,10 @@ Next time working on this project (planned 11/08/2020):
  * datapackage-ui modifications to load a schema from a URL (HTTP GET) instead of from a local file
  * Adapt the schema-list view from the Django application to pass the UUID and then datapackage-ui can load it (currently pressing a button)
 
+# TODOs
+ * Avoid using `@csrf_exempt`. See https://docs.djangoproject.com/en/3.1/ref/csrf/ (this is used at least by PUT to save the style)
+ * Stop using django-rest-framework - not really needed in this app, let's keep it Django as simple as possible
+
 # Pending infrastructure
 Some tasks to be done soon:
  * Setup unit tests
