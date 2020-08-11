@@ -46,6 +46,7 @@ Next time working on this project (planned 11/08/2020):
 
 # TODOs
  * Avoid using `@csrf_exempt`. See https://docs.djangoproject.com/en/3.1/ref/csrf/ (this is used at least by PUT to save the style)
+ * Make sure that `CsrfViewMiddleware` in the settings.py is enabled
  * Stop using django-rest-framework - not really needed in this app, let's keep it Django as simple as possible
 
 # Pending infrastructure
