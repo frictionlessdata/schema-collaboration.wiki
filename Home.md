@@ -46,6 +46,7 @@ Next time working on this project (planned 11/08/2020):
  * Save new schemas (POST) or update existing schemas (PUT). I realise that we need to keep history of edits very importantly when this is going to be used
  * Feedback to the user on Save/Update
  * Removed django-rest-framework. Not needed and it made some operations less transparent
+ * In the model Schema the schema field is now a TextField instead of Binary. In the future it might be a JSON
 
 **TODO:**
  * ??? (improve UI for the demo, prepare unit tests, prepare Django admin?)
