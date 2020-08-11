@@ -39,6 +39,11 @@ Next time working on this project (planned 11/08/2020):
  * It would be really good if I could make that a request like: http://127.0.0.1:8000/static/datapackage-ui/index.html?uuid=testtest makes datapackage-ui to fetch the schema from the recently added "raw get of schema". This might need investigation on how the React components work
  * Setup unit tests runner
 
+## Day 3 (11/08/2020)
+**DONE:**
+ * datapackage-ui modifications to load a schema from a URL (HTTP GET) instead of from a local file
+ * Adapt the schema-list view from the Django application to pass the UUID and then datapackage-ui can load it (currently pressing a button)
+
 # Pending infrastructure
 Some tasks to be done soon:
  * Setup unit tests
