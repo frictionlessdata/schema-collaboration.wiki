@@ -43,11 +43,17 @@ Next time working on this project (planned 11/08/2020):
 **DONE:**
  * datapackage-ui modifications to load a schema from a URL (HTTP GET) instead of from a local file
  * Adapt the schema-list view from the Django application to pass the UUID and then datapackage-ui can load it (currently pressing a button)
+ * Save new schemas (POST) or update existing schemas (PUT). I realise that we need to keep history of edits very importantly when this is going to be used
+ * Feedback to the user on Save/Update
+ * Removed django-rest-framework. Not needed and it made some operations less transparent
+
+**TODO:**
+ * ??? (improve UI for the demo, prepare unit tests, prepare Django admin?)
+ * Demo in the afternoon
 
 # TODOs
  * Avoid using `@csrf_exempt`. See https://docs.djangoproject.com/en/3.1/ref/csrf/ (this is used at least by PUT to save the style)
  * Make sure that `CsrfViewMiddleware` in the settings.py is enabled
- * Stop using django-rest-framework - not really needed in this app, let's keep it Django as simple as possible
 
 # Pending infrastructure
 Some tasks to be done soon:
