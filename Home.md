@@ -53,16 +53,25 @@ Next time working on this project (planned 11/08/2020):
 **DONE:**
  * I wanted to know the number of visitors of https://carles.eu.pythonanywhere.com/ . For simplicity in generating and gathering data I preferred to stay away from local logs (sorry my old friend Webalizer), I didn't want to change Django code for tracking, I didn't want to deploy self-hosted services and I wanted to avoid Google Analytics and similar services. I've found (thanks Martin for the link!) [GoatCounter](https://www.goatcounter.com/) and it's exactly what I wanted! Since I'm trying to do everything as open as possible I've also opened the data for the example instance: https://carles-eu-pythonanywhere-com.goatcounter.com/
  * Setup unit tests (with one unit test so far!), [GitHub Actions](https://github.com/frictionlessdata/schema-collaboration/actions) for running the unit tests, coverall for displaying the coverage (only 75%, this is to be improved next)
+ * Spent some time reading https://github.com/frictionlessdata/project/blob/master/rfcs/0006-software-structure.md - good to see these changes!
+ * Add unit tests to 95% code coverage. Extremely easy with a small and simple code base!
+ * Demo of the application with Lilly
 
-**TODO:**
- * ??? (improve UI for the demo, prepare unit tests, prepare Django admin?)
- * Demo in the afternoon
+# Next steps
+Next working day planned for 12/08/2020.
 
-# TODOs
+ * Address technical debt (see below)
+ * Look at how to "extend" Data Package Creator without a git fork+override code
+ * Assign a "person" and "title" to the existing schemas
+ * Create view with all the schemas for a person
+ * Add status of a schema:
+  * pending changes by the researcher
+  * pending changes by the data manager
+  * cancelled
+ * Add authentication for the data manager
+
+# Technical debt
+I wanted to have a working end to end user journey with the Data Package Creator changes so I took some shortcuts to get there: specially on csrf handling:
+
  * Avoid using `@csrf_exempt`. See https://docs.djangoproject.com/en/3.1/ref/csrf/ (this is used at least by PUT to save the style)
  * Make sure that `CsrfViewMiddleware` in the settings.py is enabled
-
-# Pending infrastructure
-Some tasks to be done soon:
- * Setup unit tests
- * Setup Github Actions to execute the unit tests + badges for code coverage
