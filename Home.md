@@ -63,6 +63,7 @@ Next working day planned for 12/08/2020.
  * Address technical debt (see below)
  * Look at how to "extend" Data Package Creator without a git fork+override code
  * Assign a "person" and "title" to the existing schemas
+ * Create a new schema, press on "Save to Server" multiple times: it creates multiple new schemas instead of updating the first created one
  * Create view with all the schemas for a person
  * Add status of a schema:
   * pending changes by the researcher
