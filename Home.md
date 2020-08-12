@@ -48,6 +48,11 @@ Next time working on this project (planned 11/08/2020):
  * Removed django-rest-framework. Not needed and it made some operations less transparent
  * In the model Schema the schema field is now a TextField instead of Binary. In the future it might be a JSON
 
+
+## Day 4 (12/08/2020)
+**DONE:**
+ * I wanted to know the number of visitors of https://carles.eu.pythonanywhere.com/ . For simplicity in generating and gathering data I preferred to stay away from local logs (sorry my friend old Webalizer), I didn't want to change Django code for tracking, I didn't want to deploy self-hosted services and I wanted to avoid Google Analytics and similar services. I've found (thanks Martin for the link!) [GoatCounter](https://www.goatcounter.com/) and it's exactly what I wanted! Since I'm trying to do everything as open as possible I've also opened the data for the example instance: https://carles-eu-pythonanywhere-com.goatcounter.com/
+
 **TODO:**
  * ??? (improve UI for the demo, prepare unit tests, prepare Django admin?)
  * Demo in the afternoon
