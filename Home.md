@@ -56,6 +56,7 @@ Next time working on this project (planned 11/08/2020):
  * Spent some time reading https://github.com/frictionlessdata/project/blob/master/rfcs/0006-software-structure.md - good to see these changes!
  * Add unit tests to 95% code coverage. Extremely easy with a small and simple code base!
  * Demo of the application with Lilly
+ * Send email to Evgeny about extending Data Package Creator instead of forking+adding specific code for this project for the "Save to server" and "Load from the server" buttons
 
 # Next steps
 Next working day planned for 12/08/2020.
