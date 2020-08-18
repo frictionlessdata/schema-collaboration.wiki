@@ -67,6 +67,10 @@ Next time working on this project (planned 11/08/2020):
  * Start setting up the management area (sidebar, People list, etc.)
  * Discussion with Jen about UI, features, etc. See [specification-ui](specification-ui)
 
+**TODO:**
+TODO for tomorrow:
+ * Deploy the changes on PythonAnywhere (including to create a datamanager user for easy testing)
+
 # Next steps
 Next working day planned for 12/08/2020.
 
