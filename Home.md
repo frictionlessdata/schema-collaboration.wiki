@@ -63,7 +63,7 @@ Next time working on this project (planned 11/08/2020):
  * Created an issue with a high-level specification to add buttons as an integrator to datapackage-ui: https://github.com/frictionlessdata/datapackage-ui/issues/268
  * Created (twice, where is the first one?) an issue to replace Google Analytics by GoatCounter (discovered while working on schema-collaboration project): https://github.com/frictionlessdata/project/issues/532
  * Solve a csrf issue (enabled for the project, disabled for the API endpoints)
- * Discussion with Jen about UI, features, etc. See (specification-ui)[specification-ui.md]
+ * Discussion with Jen about UI, features, etc. See [specification-ui](specification-ui.md)
 
 # Next steps
 Next working day planned for 12/08/2020.
