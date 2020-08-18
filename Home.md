@@ -58,6 +58,11 @@ Next time working on this project (planned 11/08/2020):
  * Demo of the application with Lilly
  * Send email to Evgeny about extending Data Package Creator instead of forking+adding specific code for this project for the "Save to server" and "Load from the server" buttons
 
+## Day 5 (18/08/2020)
+**DONE:**
+ * Created an issue with a high-level specification to add buttons as an integrator to datapackage-ui: https://github.com/frictionlessdata/datapackage-ui/issues/268
+ * Created (twice, where is the first one?) an issue to replace Google Analytics by GoatCounter (discovered while working on schema-collaboration project): https://github.com/frictionlessdata/project/issues/532
+
 # Next steps
 Next working day planned for 12/08/2020.
 
