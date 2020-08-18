@@ -62,12 +62,11 @@ Next time working on this project (planned 11/08/2020):
 **DONE:**
  * Created an issue with a high-level specification to add buttons as an integrator to datapackage-ui: https://github.com/frictionlessdata/datapackage-ui/issues/268
  * Created (twice, where is the first one?) an issue to replace Google Analytics by GoatCounter (discovered while working on schema-collaboration project): https://github.com/frictionlessdata/project/issues/532
+ * Solve a csrf issue (enabled for the project, disabled for the API endpoints)
 
 # Next steps
 Next working day planned for 12/08/2020.
 
- * Address technical debt (see below)
- * Look at how to "extend" Data Package Creator without a git fork+override code
  * Assign a "person" and "title" to the existing schemas
  * Create a new schema, press on "Save to Server" multiple times: it creates multiple new schemas instead of updating the first created one
  * Create view with all the schemas for a person
@@ -78,7 +77,4 @@ Next working day planned for 12/08/2020.
  * Add authentication for the data manager
 
 # Technical debt
-I wanted to have a working end to end user journey with the Data Package Creator changes so I took some shortcuts to get there: specially on csrf handling:
-
- * Avoid using `@csrf_exempt`. See https://docs.djangoproject.com/en/3.1/ref/csrf/ (this is used at least by PUT to save the style)
- * Make sure that `CsrfViewMiddleware` in the settings.py is enabled
+Nothing known or voluntarily at the moment.
