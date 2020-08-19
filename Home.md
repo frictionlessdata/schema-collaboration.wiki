@@ -94,8 +94,8 @@ Next working day planned for 12/08/2020.
  * Create a Docker image to be easily deployed
  * When https://github.com/frictionlessdata/datapackage-ui/issues/268 is done: switch the current code to this
  * Plan, implement saving a data file/sample for validation
- * Status of a Dataschema
- * Catchup with unit tests
+ * Status of a Dataschema (datamanager to add them, use them)
+ * Comments and TODOs per datapackage
 
 # Technical debt
-Nothing known or voluntarily at the moment.
+ * Catchup with unit tests
