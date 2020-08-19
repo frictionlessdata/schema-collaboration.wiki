@@ -70,32 +70,28 @@ Next time working on this project (planned 11/08/2020):
 ## Day 6 (19/08/2020)
 **DONE:**
  * Add, edit, list people
- * Add "Collaborators" and name to Dataschema
- * Edit Dataschema name and collaborators
- * Add breadcrumbs
-
-**TODO:**
-TODO for tomorrow:
- * Deploy the changes on PythonAnywhere (including to create a datamanager user for easy testing)
+ * Rename Schema models to Datapackage (and views, urls, templates, etc.)
+ * Add "Collaborators" and name to Dataschema model
+ * Edit Dataschema: change name and collaborators
+ * Add breadcrumbs to help navigation
+ * List of the Datapackages per a user
+ * Add demo feature to list the datapackage of "Sheldon Cooper"
+ * Squash migrations
+ * Deploy in PythonAnywhere (creating the admin user, datamanger user, Sheldon Cooper, create a datapackage for Sheldon Cooper, etc.)
 
 # Next steps
-Next working day planned for 12/08/2020.
-
- * Assign a "person" and "title" to the existing schemas
- * Create a new schema, press on "Save to Server" multiple times: it creates multiple new schemas instead of updating the first created one
- * Create view with all the schemas for a person
+ * Create a new schema, press on "Save to Server" multiple times: it creates multiple new schemas instead of updating the first created one (this will be fixed as part of moving to the datacreator package-ui new interface)
  * Add status of a schema:
   * pending changes by the researcher
   * pending changes by the data manager
   * cancelled
- * Add authentication for the data manager
 
 # Big tasks
- * Create a Docker image to be easily deployed
  * When https://github.com/frictionlessdata/datapackage-ui/issues/268 is done: switch the current code to this
- * Plan, implement saving a data file/sample for validation
  * Status of a Dataschema (datamanager to add them, use them)
  * Comments and TODOs per datapackage
+ * Create a Docker image to be easily deployed
+ * Plan, implement saving a data file/sample for validation
 
 # Technical debt
  * Catchup with unit tests
