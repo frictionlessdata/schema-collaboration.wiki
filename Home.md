@@ -80,16 +80,19 @@ Next time working on this project (planned 11/08/2020):
  * Deploy in PythonAnywhere (creating the admin user, datamanger user, Sheldon Cooper, create a datapackage for Sheldon Cooper, etc.)
 
 # Next steps
- * Create a new schema, press on "Save to Server" multiple times: it creates multiple new schemas instead of updating the first created one (this will be fixed as part of moving to the datacreator package-ui new interface)
  * Add status of a schema:
-  * pending changes by the researcher
-  * pending changes by the data manager
-  * cancelled
+  * Create the model and data manager can populate this in the admin (with the external simplified status: draft, in-progress, completed)
+  * Modify Datapackage to have a FK to the Status
+  * Display the internal status to the data manager
+  * Display the external status to the collaborators
+ * Start thinking on the comments and TODOs
+
+Next working day: *8th of September*
 
 # Big tasks
- * When https://github.com/frictionlessdata/datapackage-ui/issues/268 is done: switch the current code to this
  * Status of a Dataschema (datamanager to add them, use them)
  * Comments and TODOs per datapackage
+ * When https://github.com/frictionlessdata/datapackage-ui/issues/268 is done: switch the current code to this
  * Create a Docker image to be easily deployed
  * Plan, implement saving a data file/sample for validation
 
