@@ -67,6 +67,13 @@ Next time working on this project (planned 11/08/2020):
  * Start setting up the management area (sidebar, People list, etc.)
  * Discussion with Jen about UI, features, etc. See [specification-ui](specification-ui)
 
+## Day 6 (19/08/2020)
+**DONE:**
+ * Add, edit, list people
+ * Add "Collaborators" and name to Dataschema
+ * Edit Dataschema name and collaborators
+ * Add breadcrumbs
+
 **TODO:**
 TODO for tomorrow:
  * Deploy the changes on PythonAnywhere (including to create a datamanager user for easy testing)
@@ -82,6 +89,13 @@ Next working day planned for 12/08/2020.
   * pending changes by the data manager
   * cancelled
  * Add authentication for the data manager
+
+# Big tasks
+ * Create a Docker image to be easily deployed
+ * When https://github.com/frictionlessdata/datapackage-ui/issues/268 is done: switch the current code to this
+ * Plan, implement saving a data file/sample for validation
+ * Status of a Dataschema
+ * Catchup with unit tests
 
 # Technical debt
 Nothing known or voluntarily at the moment.
