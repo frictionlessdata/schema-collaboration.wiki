@@ -89,8 +89,14 @@ Next time working on this project (planned 11/08/2020):
 
 Next working day: *8th of September*
 
+## Day 7 (08/09/2020)
+**DONE:**
+ * Write mid-tool-fund small summary
+ * For the data-manager to send a link to the data package: add integration with https://clipboardjs.com/
+ * Add the datapackage status, show it in the lists (management and public), allow to be editable in the forms and displayed in the detail views
+ * Show collaborators in the resarch list of data packages
+
 # Big tasks
- * Status of a Dataschema (datamanager to add them, use them)
  * Comments and TODOs per datapackage
  * When https://github.com/frictionlessdata/datapackage-ui/issues/268 is done: switch the current code to this
  * Create a Docker image to be easily deployed
