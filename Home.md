@@ -95,9 +95,11 @@ Next working day: *8th of September*
  * For the data-manager to send a link to the data package: add integration with https://clipboardjs.com/
  * Add the datapackage status, show it in the lists (management and public), allow to be editable in the forms and displayed in the detail views
  * Show collaborators in the research list of data packages
+ * Add Comments in the Datapackage details (private and not private)
 
-# Big tasks
- * Comments and TODOs per datapackage
+# Next tasks
+ * Test, improve comments
+ * Add TODOs
  * When https://github.com/frictionlessdata/datapackage-ui/issues/268 is done: switch the current code to this
  * Create a Docker image to be easily deployed
  * Plan, implement saving a data file/sample for validation
