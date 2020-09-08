@@ -98,7 +98,9 @@ Next working day: *8th of September*
  * Add Comments in the Datapackage details (private and not private)
 
 # Next tasks
- * Test, improve comments
+ * When adding a Comment: show confirmation message
+ * If adding a comment fails: shows errors (but it cannot fail currently...)
+ * Test, improve comments in general
  * Add TODOs
  * When https://github.com/frictionlessdata/datapackage-ui/issues/268 is done: switch the current code to this
  * Create a Docker image to be easily deployed
