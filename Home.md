@@ -94,7 +94,7 @@ Next working day: *8th of September*
  * Write mid-tool-fund small summary
  * For the data-manager to send a link to the data package: add integration with https://clipboardjs.com/
  * Add the datapackage status, show it in the lists (management and public), allow to be editable in the forms and displayed in the detail views
- * Show collaborators in the resarch list of data packages
+ * Show collaborators in the research list of data packages
 
 # Big tasks
  * Comments and TODOs per datapackage
