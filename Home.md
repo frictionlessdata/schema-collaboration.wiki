@@ -101,16 +101,23 @@ Next working day: *8th of September*
 **DONE:**
  * Add Comments in the Datapackage as a Manager and as a collaborator
  * Add message box notification when the comment is correctly added
+ * Unit tests for comments (basics)
+ * Refactor comments to have the same functionality for management and collaborators
+ * Comments for collaborators: cannot be public (hide option and field on the list)
+ * Make comments that are not valid to show the errors
+
+## Day 9 (15/09/2020)
+**DONE:**
 
 # Next tasks
- * If adding a comment fails: shows errors (but it cannot fail currently...)
- * Landing page before editing (see the comments, instructions, etc.)
+ * Follow up meeting with Lilly
+ * Export schema to PDF
  * Test with Jen / improvements
  * When https://github.com/frictionlessdata/datapackage-ui/issues/268 is done: switch the current code to this
  * Create a Docker image to be easily deployed
- * Export as schema to PDF
+ * Documentation of installation and usage
  * Add missing required fields in datapackage-ui
+ 
  * Plan, implement saving a data file/sample for validation
  
- * Add TODOs
- * Catchup with unit tests
+ * Add TODOs?
