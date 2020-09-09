@@ -97,8 +97,12 @@ Next working day: *8th of September*
  * Show collaborators in the research list of data packages
  * Add Comments in the Datapackage details (private and not private)
 
+## Day 8 (09/09/2020)
+**DONE:**
+ * Add Comments in the Datapackage as a Manager and as a collaborator
+ * Add message box notification when the comment is correctly added
+
 # Next tasks
- * When adding a Comment: show confirmation message
  * If adding a comment fails: shows errors (but it cannot fail currently...)
  * Test, improve comments in general
  * Add TODOs
