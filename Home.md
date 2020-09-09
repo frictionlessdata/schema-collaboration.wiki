@@ -104,11 +104,13 @@ Next working day: *8th of September*
 
 # Next tasks
  * If adding a comment fails: shows errors (but it cannot fail currently...)
- * Test, improve comments in general
- * Add TODOs
+ * Landing page before editing (see the comments, instructions, etc.)
+ * Test with Jen / improvements
  * When https://github.com/frictionlessdata/datapackage-ui/issues/268 is done: switch the current code to this
  * Create a Docker image to be easily deployed
+ * Export as schema to PDF
+ * Add missing required fields in datapackage-ui
  * Plan, implement saving a data file/sample for validation
-
-# Technical debt
+ 
+ * Add TODOs
  * Catchup with unit tests
