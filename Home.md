@@ -110,8 +110,9 @@ Next working day: *8th of September*
 **DONE:**
  * Watched part of the previous Frictionless Data community call (https://www.youtube.com/watch?v=HezM-DPB2v4), specially regarding the issue https://github.com/frictionlessdata/project/issues/532
  * Prepare demo for Lilly/Evgeny: fix typos, test happy paths, etc.
- * Improve PDF and Markdown basic code
+ * Improve PDF and Markdown generation code
  * Demo to Lilly and Evgeny
+ * Improve template to generate Markdown from datapackage schema
 
 # Next tasks
  * Follow up meeting with Lilly
