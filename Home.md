@@ -108,6 +108,10 @@ Next working day: *8th of September*
 
 ## Day 9 (15/09/2020)
 **DONE:**
+ * Watched part of the previous Frictionless Data community call (https://www.youtube.com/watch?v=HezM-DPB2v4), specially regarding the issue https://github.com/frictionlessdata/project/issues/532
+ * Prepare demo for Lilly/Evgeny: fix typos, test happy paths, etc.
+ * Improve PDF and Markdown basic code
+ * Demo to Lilly and Evgeny
 
 # Next tasks
  * Follow up meeting with Lilly
