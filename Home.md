@@ -117,12 +117,20 @@ Next working day: *8th of September*
 ## Day 10 (16/09/2020)
 **DONE:**
  * Export schema to PDF
- * Unit tests schema to Markdown and PDF. Fix Github Workflow to generate the PDF
+ * Unit tests schema to Markdown and PDF. Fix Github Workflow to generate the PDF (add Pandoc and related packages)
  * Start setting up the Docker image for the schema-collaboration
+ * Docker image working! Using supervisord to run nginx and gunicorn. See next day TODO but good progress on this side
 
+## Day 11 (22/09/2020)
+**TODO:**
+Planned TODO to finish Docker:
+ * Write instructions to build the Docker image
+ * Write Django command to create the admin user, a datamanager user and a Person linked to the datamanager
+ * Update Docker (and the general isntructions) to use this command. Similar approach to MariaDB Docker image for the root user: pass the username, user login and password via the command line and create if it doesn't exist
+ * Automate the creation of the Docker image from Github push (latest) (later on for the releases?) and perhaps once a month for security updates?
+ * Document with an example how to use the Docker image using docker-compose.yml file and how to use for Sqlite3 (testing only) and for MariaDB
 
 # Next tasks
- * Follow up meeting with Lilly
  * Test with Jen / improvements
  * When https://github.com/frictionlessdata/datapackage-ui/issues/268 is done: switch the current code to this
  * Create a Docker image to be easily deployed
@@ -131,4 +139,4 @@ Next working day: *8th of September*
  
  * Plan, implement saving a data file/sample for validation
  
- * Add TODOs?
+ * Add TODOs? (like comments but with a checkbox to mark them as "Done!" and "Verified!")
