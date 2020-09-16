@@ -114,9 +114,15 @@ Next working day: *8th of September*
  * Demo to Lilly and Evgeny
  * Improve template to generate Markdown from datapackage schema
 
+## Day 10 (16/09/2020)
+**DONE:**
+ * Export schema to PDF
+ * Unit tests schema to Markdown and PDF. Fix Github Workflow to generate the PDF
+ * Start setting up the Docker image for the schema-collaboration
+
+
 # Next tasks
  * Follow up meeting with Lilly
- * Export schema to PDF
  * Test with Jen / improvements
  * When https://github.com/frictionlessdata/datapackage-ui/issues/268 is done: switch the current code to this
  * Create a Docker image to be easily deployed
