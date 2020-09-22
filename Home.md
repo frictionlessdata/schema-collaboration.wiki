@@ -122,12 +122,19 @@ Next working day: *8th of September*
  * Docker image working! Using supervisord to run nginx and gunicorn. See next day TODO but good progress on this side
 
 ## Day 11 (22/09/2020)
+**DONE::**
+ * Created two Django commands:
+   * Create the data manager user and person
+   * Create the data package default status
+ * Investigated automatic builds on DockerHub for the image. Not able at the moment. There seems to be two routes:
+   * GitHub to push the changes into Docker: for this I would need to enter the Docker login and access token into GithubAction Secrets. I don't have the access to add secrets in https://github.com/frictionlessdata/schema-collaboration/settings
+   * Docker to pull from Github. I've granted Docker to the Github repos that I have access (private repos mandatory? I don't like it but not a problem). But when I go to https://hub.docker.com/repository/docker/cpina/schema-collaboration/builds/edit I cannot select frictionless organisation. For future reference, the instructions are: https://docs.docker.com/docker-hub/builds/
+ * For now I'll keep doing `docker push cpina/schema-collaboration` in the command line.
+ 
 **TODO:**
 Planned TODO to finish Docker:
  * Write instructions to build the Docker image
- * Write Django command to create the admin user, a datamanager user and a Person linked to the datamanager
  * Update Docker (and the general isntructions) to use this command. Similar approach to MariaDB Docker image for the root user: pass the username, user login and password via the command line and create if it doesn't exist
- * Automate the creation of the Docker image from Github push (latest) (later on for the releases?) and perhaps once a month for security updates?
  * Document with an example how to use the Docker image using docker-compose.yml file and how to use for Sqlite3 (testing only) and for MariaDB
 
 # Next tasks
