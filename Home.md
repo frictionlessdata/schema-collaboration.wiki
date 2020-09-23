@@ -122,7 +122,7 @@ Next working day: *8th of September*
  * Docker image working! Using supervisord to run nginx and gunicorn. See next day TODO but good progress on this side
 
 ## Day 11 (22/09/2020)
-**DONE::**
+**DONE:**
  * Created two Django commands:
    * Create the data manager user and person
    * Create the data package default status
@@ -130,7 +130,15 @@ Next working day: *8th of September*
    * GitHub to push the changes into Docker: for this I would need to enter the Docker login and access token into GithubAction Secrets. I don't have the access to add secrets in https://github.com/frictionlessdata/schema-collaboration/settings
    * Docker to pull from Github. I've granted Docker to the Github repos that I have access (private repos mandatory? I don't like it but not a problem). But when I go to https://hub.docker.com/repository/docker/cpina/schema-collaboration/builds/edit I cannot select frictionless organisation. For future reference, the instructions are: https://docs.docker.com/docker-hub/builds/
  * For now I'll keep doing `docker push cpina/schema-collaboration` in the command line.
- 
+
+## Day 12 (23/09/2020)
+**DONE:**
+ * Improve Docker instructions (specify variables, docker-compose.yml examples, etc.), ready for production, etc.
+ * Improve Docker scripts
+ * Notes to myself:
+  * To build in ~/git/schema-collaboration: docker build -t cpina/schema-collaboration .
+  * To push: docker push cpina/schema-collaboration
+
 **TODO:**
 Planned TODO to finish Docker:
  * Write instructions to build the Docker image
