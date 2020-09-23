@@ -138,12 +138,13 @@ Next working day: *8th of September*
  * Notes to myself:
   * To build in ~/git/schema-collaboration: docker build -t cpina/schema-collaboration .
   * To push: docker push cpina/schema-collaboration
+ * Added curlylint support (https://www.curlylint.org/) linting of the templates
+ * Soon end of the day. The docker packaging and writing documentation for Docker took a bit longer than expected. curlylint took shorter
 
 **TODO:**
-Planned TODO to finish Docker:
- * Write instructions to build the Docker image
- * Update Docker (and the general isntructions) to use this command. Similar approach to MariaDB Docker image for the root user: pass the username, user login and password via the command line and create if it doesn't exist
- * Document with an example how to use the Docker image using docker-compose.yml file and how to use for Sqlite3 (testing only) and for MariaDB
+ * Before the next day Jen (real data manager) will play with the system and identify issues
+ * Perhaps Plan and implement saving a data file/sample for validation
+ * Perhaps adding extra fields in datapackage-ui?
 
 # Next tasks
  * Test with Jen / improvements
