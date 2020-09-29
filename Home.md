@@ -146,9 +146,11 @@ Next working day: *8th of September*
  * Investigate changes made by roll from https://github.com/frictionlessdata/datapackage-ui/pull/272#
  * Migrate existing functionality from the fork of datapackage-ui to use external files and overwriting only EditorButtons.js (instead of changing the side bar like before) (see https://github.com/frictionlessdata/schema-collaboration/tree/master/datapackage-ui-schema-collaboration)
  * Wrote https://github.com/frictionlessdata/datapackage-ui/pull/272#issuecomment-700693866 . Remembered how we did in 2012 the citation style editor
+ * Set the "title" of the datapackage in the database from the JSON information
+ * Add default status for created Datapackages (e.g. to Draft)
 
 **TODO:**
- * Before the next day Jen (real data manager) will play with the system and identify issues
+ * Jen (real data manager) will play with the system and identify issues
  * Perhaps Plan and implement saving a data file/sample for validation
  * Perhaps adding extra fields in datapackage-ui?
 
