@@ -144,7 +144,8 @@ Next working day: *8th of September*
 ## Day 13 (29/09/2020)
 **DONE**:
  * Investigate changes made by roll from https://github.com/frictionlessdata/datapackage-ui/pull/272#
- * Migrate existing functionality from the fork of datapackage-ui to use external files and overwriting only EditorButtons.js (instead of changing the side bar like before)
+ * Migrate existing functionality from the fork of datapackage-ui to use external files and overwriting only EditorButtons.js (instead of changing the side bar like before) (see https://github.com/frictionlessdata/schema-collaboration/tree/master/datapackage-ui-schema-collaboration)
+ * Wrote https://github.com/frictionlessdata/datapackage-ui/pull/272#issuecomment-700693866 . Remembered how we did in 2012 the citation style editor
 
 **TODO:**
  * Before the next day Jen (real data manager) will play with the system and identify issues
