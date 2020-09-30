@@ -152,6 +152,8 @@ Next working day: *8th of September*
 ## Day 14 (30/09/2020)
 **DONE:**
  * Instead of overwriting the EditorButtons component: it creates SchemaCollaborationEditorButtons and passes it on the constructor of `datapackageUi`. It adapts datapackageUi `index.html` to pass the parameter, change the title, etc.
+ * Finally the data packages are loaded automatically without the user having the press "Load from Server". Learnt bits of React on the way to this one!
+ * Spent time deploying to "production" (test server): https://carles.eu.pythonanywhere.com/ . Unexpected problems on updating the index.html file (which was available locally but not when deployed)
 
 **TODO:**
  * Jen (real data manager) will play with the system and identify issues
