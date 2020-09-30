@@ -149,6 +149,10 @@ Next working day: *8th of September*
  * Set the "title" of the datapackage in the database from the JSON information
  * Add default status for created Datapackages (e.g. to Draft)
 
+## Day 14 (30/09/2020)
+**DONE:**
+ * Instead of overwriting the EditorButtons component: it creates SchemaCollaborationEditorButtons and passes it on the constructor of `datapackageUi`. It adapts datapackageUi `index.html` to pass the parameter, change the title, etc.
+
 **TODO:**
  * Jen (real data manager) will play with the system and identify issues
  * Perhaps Plan and implement saving a data file/sample for validation
