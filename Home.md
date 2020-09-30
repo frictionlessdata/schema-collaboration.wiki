@@ -156,6 +156,7 @@ Next working day: *8th of September*
  * Spent time deploying to "production" (test server): https://carles.eu.pythonanywhere.com/ . Unexpected problems on updating the index.html file (which was available locally but not when deployed)
 
 **TODO:**
+ * Use a Toaster message in React for confirming that the datapackage schema has been saved
  * Jen (real data manager) will play with the system and identify issues
  * Perhaps Plan and implement saving a data file/sample for validation
  * Perhaps adding extra fields in datapackage-ui?
