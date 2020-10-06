@@ -159,12 +159,12 @@ Next working day: *8th of September*
 ## Day 15 (6/09/2020)
 **DONE:**
  * Better technical integration between `schema-collaboration` and `datapackage-ui`. Now `datapackage-ui` is a dependency in the react projects of `schema-collaboration`. From the user point of view is the same but it's easier to maintain in long term.
+ * Fixed bugs / problems around react-toastify for the notifications
+ * Test new deployment approach on localhost (obviously) and PythonAnywhere
 
 **TODO next:**
- * After the better integration with `datapackage-ui` the toaster notification for "dataschema saved correctly" is not working. I need to fix it.
+ * Test the new integration on the Docker Image (generate a new one, test)
  * When the toaster works as good as before: see commit message 4dd1140aedb263c9da107d04dc184af063104181: need to show a nicer toaster notification, bigger, appearing on the top
- * Test the new implementation on Python Anywhere "live" server
- * Test the new implementation on the Docker Image (generate a new one, test)
 
 **TODO:**
  * Jen (real data manager) will play with the system and identify issues
