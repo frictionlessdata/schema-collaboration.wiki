@@ -165,6 +165,7 @@ Next working day: *8th of September*
 **TODO next:**
  * Test the new integration on the Docker Image (generate a new one, test)
  * When the toaster works as good as before: see commit message 4dd1140aedb263c9da107d04dc184af063104181: need to show a nicer toaster notification, bigger, appearing on the top
+ * If the datapackage-ui in schema-collaboration is launched without uuid: warn the user
 
 **TODO:**
  * Jen (real data manager) will play with the system and identify issues
