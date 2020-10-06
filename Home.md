@@ -154,9 +154,19 @@ Next working day: *8th of September*
  * Instead of overwriting the EditorButtons component: it creates SchemaCollaborationEditorButtons and passes it on the constructor of `datapackageUi`. It adapts datapackageUi `index.html` to pass the parameter, change the title, etc.
  * Finally the data packages are loaded automatically without the user having the press "Load from Server". Learnt bits of React on the way to this one!
  * Spent time deploying to "production" (test server): https://carles.eu.pythonanywhere.com/ . Unexpected problems on updating the index.html file (which was available locally but not when deployed)
+ * Very basic React Toastify implementation: nicer notification when the user saves the datapackage schema in the server
+
+## Day 15 (6/09/2020)
+**DONE:**
+ * Better technical integration between `schema-collaboration` and `datapackage-ui`. Now `datapackage-ui` is a dependency in the react projects of `schema-collaboration`. From the user point of view is the same but it's easier to maintain in long term.
+
+**TODO next:**
+ * After the better integration with `datapackage-ui` the toaster notification for "dataschema saved correctly" is not working. I need to fix it.
+ * When the toaster works as good as before: see commit message 4dd1140aedb263c9da107d04dc184af063104181: need to show a nicer toaster notification, bigger, appearing on the top
+ * Test the new implementation on Python Anywhere "live" server
+ * Test the new implementation on the Docker Image (generate a new one, test)
 
 **TODO:**
- * Use a Toaster message in React for confirming that the datapackage schema has been saved
  * Jen (real data manager) will play with the system and identify issues
  * Perhaps Plan and implement saving a data file/sample for validation
  * Perhaps adding extra fields in datapackage-ui?
