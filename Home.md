@@ -162,23 +162,22 @@ Next working day: *8th of September*
  * Fixed bugs / problems around react-toastify for the notifications
  * Test new deployment approach on localhost (obviously) and PythonAnywhere
 
-**TODO next:**
- * Test the new integration on the Docker Image (generate a new one, test)
- * When the toaster works as good as before: see commit message 4dd1140aedb263c9da107d04dc184af063104181: need to show a nicer toaster notification, bigger, appearing on the top
- * If the datapackage-ui in schema-collaboration is launched without uuid: warn the user
+## Day 16 (7/09/2020)
+**DONE:**
+ * Re-did the Docker container and tested locally
+ * Tested Docker container on a pristine Debian 10 VPS (debugged a few problems with CSRF that also happened on 127.0.0.1 but not localhost, due to Django marking the cookies as 'secure' and the VPS/127.0.0.1 not being under https)
+ * Tested Docker container on Heroku (I discovered it yesterday while explaining schema-collaboration in a meetup). Had to adjust the PORT variable and the supervisord user=root (which was not needed anyway) and it worked fine using sqlite3 (but then restarted every 24h) and using Mysql with JawsDB Mysql (ClearDB is too old and Heroku natively supports Postgresql only)
 
 **TODO:**
+ * Improve the toaster (bigger and from the top). See commit message 4dd1140aedb263c9da107d04dc184af063104181: need to show a nicer toaster notification, bigger, appearing on the top
+ * In the login page: delete (or make it configurable) the data manager username/password
+ * If the datapackage-ui in schema-collaboration is launched without uuid: warn the user (hopefully a developer testing it, seeing network requests to /Null confused me)
  * Jen (real data manager) will play with the system and identify issues
- * Perhaps Plan and implement saving a data file/sample for validation
- * Perhaps adding extra fields in datapackage-ui?
 
-# Next tasks
+# Next bigish tasks
  * Test with Jen / improvements
- * When https://github.com/frictionlessdata/datapackage-ui/issues/268 is done: switch the current code to this
- * Create a Docker image to be easily deployed
- * Documentation of installation and usage
  * Add missing required fields in datapackage-ui
- 
  * Plan, implement saving a data file/sample for validation
  
+# Future ideas
  * Add TODOs? (like comments but with a checkbox to mark them as "Done!" and "Verified!")
