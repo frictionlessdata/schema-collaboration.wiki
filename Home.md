@@ -156,13 +156,13 @@ Next working day: *8th of September*
  * Spent time deploying to "production" (test server): https://carles.eu.pythonanywhere.com/ . Unexpected problems on updating the index.html file (which was available locally but not when deployed)
  * Very basic React Toastify implementation: nicer notification when the user saves the datapackage schema in the server
 
-## Day 15 (6/09/2020)
+## Day 15 (6/10/2020)
 **DONE:**
  * Better technical integration between `schema-collaboration` and `datapackage-ui`. Now `datapackage-ui` is a dependency in the react projects of `schema-collaboration`. From the user point of view is the same but it's easier to maintain in long term.
  * Fixed bugs / problems around react-toastify for the notifications
  * Test new deployment approach on localhost (obviously) and PythonAnywhere
 
-## Day 16 (7/09/2020)
+## Day 16 (7/10/2020)
 **DONE:**
  * Re-did the Docker container and tested locally
  * Tested Docker container on a pristine Debian 10 VPS (debugged a few problems with CSRF that also happened on 127.0.0.1 but not localhost, due to Django marking the cookies as 'secure' and the VPS/127.0.0.1 not being under https)
@@ -170,9 +170,23 @@ Next working day: *8th of September*
 
 **TODO:**
  * Improve the toaster (bigger and from the top). See commit message 4dd1140aedb263c9da107d04dc184af063104181: need to show a nicer toaster notification, bigger, appearing on the top
+ * If I've tested this on Heroku: it would be nice to see if it works on Dokku (never used Dokku)
  * In the login page: delete (or make it configurable) the data manager username/password
  * If the datapackage-ui in schema-collaboration is launched without uuid: warn the user (hopefully a developer testing it, seeing network requests to /Null confused me)
  * Jen (real data manager) will play with the system and identify issues
+
+## Day 17 (13/10/2020)
+**TODO:**
+ * Prepare the demo for the day after. New things to show:
+  * Markdown, PDF exports (need to prepare a nice dataset)
+  * Docker documentation for deployments
+  * datapackage-ui as a dependency
+  * Toaster
+  * Docker on Heroku
+
+## Day 18 (14/10/2020)
+**TODO:**
+ * Demo with Lilly and roll
 
 # Next bigish tasks
  * Test with Jen / improvements
