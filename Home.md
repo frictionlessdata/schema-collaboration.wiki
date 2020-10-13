@@ -170,12 +170,22 @@ Next working day: *8th of September*
 
 **TODO:**
  * Improve the toaster (bigger and from the top). See commit message 4dd1140aedb263c9da107d04dc184af063104181: need to show a nicer toaster notification, bigger, appearing on the top
- * If I've tested this on Heroku: it would be nice to see if it works on Dokku (never used Dokku)
- * In the login page: delete (or make it configurable) the data manager username/password
- * If the datapackage-ui in schema-collaboration is launched without uuid: warn the user (hopefully a developer testing it, seeing network requests to /Null confused me)
- * Jen (real data manager) will play with the system and identify issues
 
-## Day 17 (13/10/2020)
+## Day 17  (13/10/2020, only working half a day)
+Improved small things while testing it for the demo the day after.
+
+**DONE:**
+ * Improved Management form of the dataset: checkboxes instead of a list for the status, bigger selection for the collaborators, sort alphabetically when multiple options, etc.
+ * Replaced 3 download icon buttons that were cluttering the datapackage list with a drop down button with text for Schema, Markdown and PDF
+ * Fixed "Currently deployed version: None" if the git version file didn't exist. Now it says "Unknown"
+ * Created a complete schema for the demo (datapackage-ui bug https://github.com/frictionlessdata/datapackage-ui/issues/274 opened and more to do tomorrow, need to check for duplicates)
+ * Improved Markdown output (and PDF as well) with more fields for the resources
+
+**TODO:**
+ * Open datapackage creator bugs? (missing fields or missing Collaborators roles, etc.)
+ * Make optional the "help to login" in the management login page (so it can be properly deployed)
+ * Prepare demo ideas a bit more
+
 **TODO:**
  * Prepare the demo for the day after. New things to show:
   * Markdown, PDF exports (need to prepare a nice dataset)
@@ -187,6 +197,12 @@ Next working day: *8th of September*
 ## Day 18 (14/10/2020)
 **TODO:**
  * Demo with Lilly and roll
+
+# TODO
+ * In the login page: delete (or make it configurable) the data manager username/password
+ * If the datapackage-ui in schema-collaboration is launched without uuid: warn the user (hopefully for a developer testing it, seeing network requests to /Null confused me; it should never happen in real life)
+ * Jen (real data manager) will play with the system and identify issues
+ * Test deployment using Dokku (I've never used Dokku, but I've tested and made adjustments for Heroku it would be nice)
 
 # Next bigish tasks
  * Test with Jen / improvements
