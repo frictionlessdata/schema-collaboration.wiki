@@ -185,24 +185,31 @@ Improved small things while testing it for the demo the day after.
  * Open datapackage creator bugs? (missing fields or missing Collaborators roles, etc.)
  * Make optional the "help to login" in the management login page (so it can be properly deployed)
  * Prepare demo ideas a bit more
+ * On "Create a Datapackage""
 
 **TODO:**
  * Prepare the demo for the day after. New things to show:
-  * Markdown, PDF exports (need to prepare a nice dataset)
-  * Docker documentation for deployments
-  * datapackage-ui as a dependency
-  * Toaster
-  * Docker on Heroku
 
 ## Day 18 (14/10/2020)
-**TODO:**
- * Demo with Lilly and roll
+**DONE:**
+ * "Create Datapackage": creates it before passing the UUID to datacreator-ui
+ * Demo with Lilly and roll:
+  * Use "ace_trace_gas_mixing_ratios 	Jen, Les" in live
+  * Show the new drop down options
+  * Show the toaster
+  * Show the "Edit Datapackage" new form (Status is new, Collaborators are sorted, bigger)
+  * Show the export different options
+  * Show the Docker documentation for deployments
+  * datapackage-ui as a dependency!
+  * Docker on Heroku tested
 
-# TODO
+## Day 19 (20/10/2020)
+**TODO**:
+ * *User documentation*
  * In the login page: delete (or make it configurable) the data manager username/password
  * If the datapackage-ui in schema-collaboration is launched without uuid: warn the user (hopefully for a developer testing it, seeing network requests to /Null confused me; it should never happen in real life)
  * Jen (real data manager) will play with the system and identify issues
- * Test deployment using Dokku (I've never used Dokku, but I've tested and made adjustments for Heroku it would be nice)
+ * Test deployment using Dokku? (I've never used Dokku, but I've tested and made adjustments for Heroku it would be nice)
 
 # Next bigish tasks
  * Test with Jen / improvements
