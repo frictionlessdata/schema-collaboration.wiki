@@ -212,6 +212,7 @@ Improved small things while testing it for the demo the day after.
  * Data manger to delete data packages?
  * *Avoid conflicts*: tech debt / functionality: if two collaborators or a collaborator and the data manager use the datacreator-ui: the last one to press "Save" will overwrite the changes done by another user. This might be a source of problems. Solutions: if on "Save" the datapackage has changed the user should be warned? Or when a user edits the datapackage to lock it for X amount of time? (and keep verifying if the user is editting the datapackage).
  * If the datapackage-ui in schema-collaboration is launched without uuid: warn the user (hopefully for a developer testing it, seeing network requests to /Null confused me; it should never happen in real life)
+ * Have a view to see last comments from collaborators? Currenly adding a comment doesn't change the modified time of the datapackage and it can be hard to know if a comment has been added
  * Jen (real data manager) will play with the system and identify issues
  * Test deployment using Dokku? (I've never used Dokku, but I've tested and made adjustments for Heroku it would be nice)
 
