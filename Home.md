@@ -205,11 +205,12 @@ Improved small things while testing it for the demo the day after.
 
 ## Day 19 (20/10/2020)
 **TODO**:
- * *User documentation*
+ * *User documentation*. Plan: I'll try to avoid at all cost the temptation of programming and only write documentation at least for half of the day starting in the morning. Other tasks things might be done tomorrow
  * In the login page: delete (or make it configurable) the data manager username/password
  * If the datapackage-ui in schema-collaboration is launched without uuid: warn the user (hopefully for a developer testing it, seeing network requests to /Null confused me; it should never happen in real life)
  * Jen (real data manager) will play with the system and identify issues
  * Test deployment using Dokku? (I've never used Dokku, but I've tested and made adjustments for Heroku it would be nice)
+
 
 # Next bigish tasks
  * Test with Jen / improvements
