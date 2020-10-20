@@ -207,6 +207,10 @@ Improved small things while testing it for the demo the day after.
 **TODO**:
  * *User documentation*. Plan: I'll try to avoid at all cost the temptation of programming and only write documentation at least for half of the day starting in the morning. Other tasks things might be done tomorrow
  * In the login page: delete (or make it configurable) the data manager username/password
+ * Add a button in the datacreator-ui that loads the "List of datapackages". This will help the data manager to browse back and avoid a reload.
+ * Comment object: write the __str__() (and check for the People object?)
+ * Data manger to delete data packages?
+ * *Avoid conflicts*: tech debt / functionality: if two collaborators or a collaborator and the data manager use the datacreator-ui: the last one to press "Save" will overwrite the changes done by another user. This might be a source of problems. Solutions: if on "Save" the datapackage has changed the user should be warned? Or when a user edits the datapackage to lock it for X amount of time? (and keep verifying if the user is editting the datapackage).
  * If the datapackage-ui in schema-collaboration is launched without uuid: warn the user (hopefully for a developer testing it, seeing network requests to /Null confused me; it should never happen in real life)
  * Jen (real data manager) will play with the system and identify issues
  * Test deployment using Dokku? (I've never used Dokku, but I've tested and made adjustments for Heroku it would be nice)
