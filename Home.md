@@ -204,23 +204,22 @@ Improved small things while testing it for the demo the day after.
   * Docker on Heroku tested
 
 ## Day 19 (20/10/2020)
-**TODO**:
- * *User documentation*. Plan: I'll try to avoid at all cost the temptation of programming and only write documentation at least for half of the day starting in the morning. Other tasks things might be done tomorrow
+**DONE:**
+ * User documentation. Big progress: https://github.com/frictionlessdata/schema-collaboration/blob/master/documentation/User.md . Jen to have a read-proof. Taken notes (see TODO) of things to improve.
+ 
+**TODO:**
  * In the login page: delete (or make it configurable) the data manager username/password
- * Add a button in the datacreator-ui that loads the "List of datapackages". This will help the data manager to browse back and avoid a reload.
- * Comment object: write the __str__() (and check for the People object?)
- * Data manger to delete data packages?
- * *Avoid conflicts*: tech debt / functionality: if two collaborators or a collaborator and the data manager use the datacreator-ui: the last one to press "Save" will overwrite the changes done by another user. This might be a source of problems. Solutions: if on "Save" the datapackage has changed the user should be warned? Or when a user edits the datapackage to lock it for X amount of time? (and keep verifying if the user is editting the datapackage).
- * If the datapackage-ui in schema-collaboration is launched without uuid: warn the user (hopefully for a developer testing it, seeing network requests to /Null confused me; it should never happen in real life)
- * Have a view to see last comments from collaborators? Currenly adding a comment doesn't change the modified time of the datapackage and it can be hard to know if a comment has been added
- * Jen (real data manager) will play with the system and identify issues
+ * Add a button in the datacreator-ui that goes to the "List of datapackages" (and if changes have happened to confirm with the user to leave or save?). Currently users need to click on "Save to server" then on "Back" (to go to the list of packages) and then reload.
+ * Comment object: write the __str__() (useful for the admin section)
+ * Add ability to delete packages?
+ * *Avoid conflicts*: tech debt / functionality: if two users (collaborators or collaborator+datamanager) use the datacreator-ui: the last one to press "Save" will overwrite the changes done by the other user. This might be a source of problems. Two ideas: 1) if on "Save" the datapackage has changed the user should be warned. 2) When a user edits the datapackage the system could lock it for X amount of time (and, like banks, automatically log-out the user or ask for confirmation of the user to know that the user is still there).
+ * If the datapackage-ui in schema-collaboration is launched without uuid: warn the user. This only happens if something else is broken but it's confusing: currently network requests are happening to /Null (as uuid=Null)
+ * How to know if there are new comments from collaborators? Changes in the data package are easy to see (sort by modified time). Add a list of comments? Add a "last comment added" in the List of Datapackages?
+ * Jen will use the system and identify issues
  * Test deployment using Dokku? (I've never used Dokku, but I've tested and made adjustments for Heroku it would be nice)
+ * Add missing fields in datapackage-ui (role of the authors? or institution related fields?)
 
-
-# Next bigish tasks
- * Test with Jen / improvements
- * Add missing required fields in datapackage-ui
- * Plan, implement saving a data file/sample for validation
  
 # Future ideas
+ * Plan, implement saving a data file/sample for validation. Might include storage in an object storage
  * Add TODOs? (like comments but with a checkbox to mark them as "Done!" and "Verified!")
