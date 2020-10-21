@@ -217,6 +217,8 @@ Improved small things while testing it for the demo the day after.
  * Update the datapackage name when it's saved from the datapackage creator. Previously it only happened the first time
  
 **TODO:**
+ * If the user clicks on "Exit package creator" and changes have been made: should it confirm it?
+ * Verify that the Docker container can create PDFs (it probably cannot because Dockerfile is not installing Pandoc)
  * Add ability to delete packages?
  * *Handle conflicts*: tech debt / functionality: if two users (collaborators or collaborator+datamanager) use the datacreator-ui: the last one to press "Save" will overwrite the changes done by the other user. This might be a source of problems. Two ideas: 1) if on "Save" the datapackage has changed the user should be warned. 2) When a user edits the datapackage the system could lock it for X amount of time (and, like banks, automatically log-out the user or ask for confirmation of the user to know that the user is still there).
  * If the datapackage-ui in schema-collaboration is launched without uuid: warn the user. This only happens if something else is broken but it's confusing: currently network requests are happening to /Null (as uuid=Null)
