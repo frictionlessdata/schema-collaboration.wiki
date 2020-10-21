@@ -206,11 +206,16 @@ Improved small things while testing it for the demo the day after.
 ## Day 19 (20/10/2020)
 **DONE:**
  * User documentation. Big progress: https://github.com/frictionlessdata/schema-collaboration/blob/master/documentation/User.md . Jen to have a read-proof. Taken notes (see TODO) of things to improve.
+
+## Day 20 (21/10/2020, only working half a day)
+**DONE:**
+ * Deleted "TODO" database model (not used)
+ * "Comment object": written the __str__() (useful for the admin section)
+ * Renamed People to Collaborators in the code/UI/documentation (not yet the documentation images or the model/database itself)
+ * In the login page: deleted (or make it configurable) the data manager username/password
+ * Added a button in the datacreator-ui to "Exit" going to the place where the user came from
  
 **TODO:**
- * In the login page: delete (or make it configurable) the data manager username/password
- * Add a button in the datacreator-ui that goes to the "List of datapackages" (and if changes have happened to confirm with the user to leave or save?). Currently users need to click on "Save to server" then on "Back" (to go to the list of packages) and then reload.
- * Comment object: write the __str__() (useful for the admin section)
  * Add ability to delete packages?
  * *Avoid conflicts*: tech debt / functionality: if two users (collaborators or collaborator+datamanager) use the datacreator-ui: the last one to press "Save" will overwrite the changes done by the other user. This might be a source of problems. Two ideas: 1) if on "Save" the datapackage has changed the user should be warned. 2) When a user edits the datapackage the system could lock it for X amount of time (and, like banks, automatically log-out the user or ask for confirmation of the user to know that the user is still there).
  * If the datapackage-ui in schema-collaboration is launched without uuid: warn the user. This only happens if something else is broken but it's confusing: currently network requests are happening to /Null (as uuid=Null)
