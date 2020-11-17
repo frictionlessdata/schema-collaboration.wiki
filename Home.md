@@ -194,14 +194,14 @@ Improved small things while testing it for the demo the day after.
 **DONE:**
  * "Create Datapackage": creates it before passing the UUID to datacreator-ui
  * Demo with Lilly and roll:
-  * Use "ace_trace_gas_mixing_ratios 	Jen, Les" in live
-  * Show the new drop down options
-  * Show the toaster
-  * Show the "Edit Datapackage" new form (Status is new, Collaborators are sorted, bigger)
-  * Show the export different options
-  * Show the Docker documentation for deployments
-  * datapackage-ui as a dependency!
-  * Docker on Heroku tested
+   * Use "ace_trace_gas_mixing_ratios 	Jen, Les" in live
+   * Show the new drop down options
+   * Show the toaster
+   * Show the "Edit Datapackage" new form (Status is new, Collaborators are sorted, bigger)
+   * Show the export different options
+   * Show the Docker documentation for deployments
+   * datapackage-ui as a dependency!
+   * Docker on Heroku tested
 
 ## Day 19 (20/10/2020)
 **DONE:**
