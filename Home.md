@@ -226,3 +226,31 @@ Improved small things while testing it for the demo the day after.
 **TODO:**
  * Anything from https://github.com/frictionlessdata/schema-collaboration/issues/
  * After Lilly and/or Jen use the system: fix usability issues
+
+## Jen's comments
+ * In the Data Package Creator: delete "Name" from the Metadata (left hand side panel). Click on "Validate". It says "Data package is valid!" but the Name is a required field. Same with other required fields
+ * In the Data Package Creator: the button "Exit package creator" is not obvious. Perhaps it should say "Manage data package" or "Go to..."
+ * In the Data Package Creator: should be possible to add more authors (there is a GitHub issue for this) (with their role, etc.)
+ * In "Datapackage detail" (https://carles.eu.pythonanywhere.com/management/datapackage/6bc547c9-c21c-48f2-8e9d-e7bab93f8f1d/) or the main list: https://carles.eu.pythonanywhere.com/management/ use the date using ISO8601 instead of the default Django human format
+ * Validate data package names: names of datapackage should only have some characters but the Data Package creator allows any characters (see specs)
+ * In the datapackage management (e.g. https://carles.eu.pythonanywhere.com/management/datapackage/6bc547c9-c21c-48f2-8e9d-e7bab93f8f1d/) the help_text for "Private" says "Enable if this comment is going to be visible only by you". It should be "Enable if this comment should only be visible to you"
+ * Private comment: clicking it "Private" doesn't make it Private
+ * In Datapackage Manage Edit (e.g. https://carles.eu.pythonanywhere.com/management/datapackage/6bc547c9-c21c-48f2-8e9d-e7bab93f8f1d/edit/) the breadcrumb saying "Datapackages" links to the collaborator list
+ * Data package manage (https://carles.eu.pythonanywhere.com/management/datapackage/6bc547c9-c21c-48f2-8e9d-e7bab93f8f1d/edit/): have a link to add a collaborator
+ * Exit Data Creator: it failed once (I've seen the uuid to be null)
+ * Comments: would be nice to have a checkbox to say "Done!". There is an issue ticket to deal with TODO lists that would cover this
+ * In https://carles.eu.pythonanywhere.com/datapackage/6bc547c9-c21c-48f2-8e9d-e7bab93f8f1d/ : text to "and then click on "Edit" to make changes to datapackage."
+ * In https://carles.eu.pythonanywhere.com/management/ if clicking on Options -> Collaborator View : there is no way to go back (Carles note: this is the view of the collaborator, perhaps it should open in a new tab?)
+ * Force dataset to have a name? (before creating it?)
+ * If the dataset is completed: It's still possible to make changes after being published. Should this be this way?
+ * In Progress -> In progress
+ * In the left hand side bar it says "datamanager" (this is the user). Add "User:" in the line above so it's clear that this is not an option but the user
+ * In the Edit view https://carles.eu.pythonanywhere.com/management/datapackage/6bc547c9-c21c-48f2-8e9d-e7bab93f8f1d/edit/ : it is not possible to change the name (it needs to be changed in the Data package creator). Add a help text saying "If you want to change the name, please edit the data package using Data Package Creator. See specification for the required format".
+ * Datapackage breadcrumb: it goes to the collaborator list
+ * In the Edit view like: https://carles.eu.pythonanywhere.com/management/datapackage/6bc547c9-c21c-48f2-8e9d-e7bab93f8f1d/edit/ add a "Cancel" button to go back. Check other Edit views if they miss a cancel button
+ * On Datapackage detail (https://carles.eu.pythonanywhere.com/management/datapackage/6bc547c9-c21c-48f2-8e9d-e7bab93f8f1d/) have a link to collaborator view
+ * For anything that it is a collaborator view: open in a new window. Add the "new window icon".
+
+From Carles:
+* In https://carles.eu.pythonanywhere.com/management/collaborator/list/ the left hand side panel doesn't ahve the "Collaborators" in black (and is the active section)
+
