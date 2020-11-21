@@ -222,6 +222,19 @@ Improved small things while testing it for the demo the day after.
  * "Exit package creator": if changes have been made it ask confirmation to the user to continue (lose changes) or do not exit
  * Make error message for login in red
  * Created issues https://github.com/frictionlessdata/schema-collaboration/issues/
+
+## Day 22 (24/11/2020)
+**TODO**:
+ * Fix comments from Jen
+ * Meeting with Lilly
+
+## Day 23 (01/12/2020)
+**TODO**:
+ * Fix comments from Jen/Lilly
+
+## Day 24 (02/12/2020)
+**TODO**:
+ * Update documentation with new screenshots and text from the comments?
  
 **TODO:**
  * Anything from https://github.com/frictionlessdata/schema-collaboration/issues/
