@@ -231,6 +231,11 @@ Improved small things while testing it for the demo the day after.
 ## Day 23 (01/12/2020)
 **TODO**:
  * Fix comments from Jen/Lilly
+**DONE**:
+ * Format datetimes as ISO8601
+ * Left hand side bar "Collaborators": enabled for the "Collaborators" section
+ * Fixed Private comment text
+ * Fix breadcrumb link (was saying "Datapackages" but was linking to "List of Collaborators")
 
 ## Day 24 (02/12/2020)
 **TODO**:
@@ -244,11 +249,11 @@ Improved small things while testing it for the demo the day after.
  * In the Data Package Creator: delete "Name" from the Metadata (left hand side panel). Click on "Validate". It says "Data package is valid!" but the Name is a required field. Same with other required fields
  * In the Data Package Creator: the button "Exit package creator" is not obvious. Perhaps it should say "Manage data package" or "Go to..."
  * In the Data Package Creator: should be possible to add more authors (there is a GitHub issue for this) (with their role, etc.)
- * In "Datapackage detail" (https://carles.eu.pythonanywhere.com/management/datapackage/6bc547c9-c21c-48f2-8e9d-e7bab93f8f1d/) or the main list: https://carles.eu.pythonanywhere.com/management/ use the date using ISO8601 instead of the default Django human format
+ * DONE! In "Datapackage detail" (https://carles.eu.pythonanywhere.com/management/datapackage/6bc547c9-c21c-48f2-8e9d-e7bab93f8f1d/) or the main list: https://carles.eu.pythonanywhere.com/management/ use the date using ISO8601 instead of the default Django human format
  * Validate data package names: names of datapackage should only have some characters but the Data Package creator allows any characters (see specs)
- * In the datapackage management (e.g. https://carles.eu.pythonanywhere.com/management/datapackage/6bc547c9-c21c-48f2-8e9d-e7bab93f8f1d/) the help_text for "Private" says "Enable if this comment is going to be visible only by you". It should be "Enable if this comment should only be visible to you"
+ * DONE! In the datapackage management (e.g. https://carles.eu.pythonanywhere.com/management/datapackage/6bc547c9-c21c-48f2-8e9d-e7bab93f8f1d/) the help_text for "Private" says "Enable if this comment is going to be visible only by you". It should be "Enable if this comment should only be visible to you"
  * Private comment: clicking it "Private" doesn't make it Private
- * In Datapackage Manage Edit (e.g. https://carles.eu.pythonanywhere.com/management/datapackage/6bc547c9-c21c-48f2-8e9d-e7bab93f8f1d/edit/) the breadcrumb saying "Datapackages" links to the collaborator list
+ * DONE! In Datapackage Manage Edit (e.g. https://carles.eu.pythonanywhere.com/management/datapackage/6bc547c9-c21c-48f2-8e9d-e7bab93f8f1d/edit/) the breadcrumb saying "Datapackages" links to the collaborator list
  * Data package manage (https://carles.eu.pythonanywhere.com/management/datapackage/6bc547c9-c21c-48f2-8e9d-e7bab93f8f1d/edit/): have a link to add a collaborator
  * Exit Data Creator: it failed once (I've seen the uuid to be null)
  * Comments: would be nice to have a checkbox to say "Done!". There is an issue ticket to deal with TODO lists that would cover this
@@ -265,5 +270,5 @@ Improved small things while testing it for the demo the day after.
  * For anything that it is a collaborator view: open in a new window. Add the "new window icon".
 
 From Carles:
-* In https://carles.eu.pythonanywhere.com/management/collaborator/list/ the left hand side panel doesn't ahve the "Collaborators" in black (and is the active section)
+* DONE! In https://carles.eu.pythonanywhere.com/management/collaborator/list/ the left hand side panel doesn't ahve the "Collaborators" in black (and is the active section)
 
