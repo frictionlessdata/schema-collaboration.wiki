@@ -228,14 +228,21 @@ Improved small things while testing it for the demo the day after.
  * Fix comments from Jen
  * Meeting with Lilly
 
-## Day 23 (01/12/2020)
-**TODO**:
- * Fix comments from Jen/Lilly
 **DONE**:
  * Format datetimes as ISO8601
  * Left hand side bar "Collaborators": enabled for the "Collaborators" section
  * Fixed Private comment text
  * Fix breadcrumb link (was saying "Datapackages" but was linking to "List of Collaborators")
+ * In Progress -> In progress
+ * Open collaborator views in a new tab. Add icon when opening to a new tab
+ * Improve left hand side bar
+ * Add button to copy the collaborator's URL in the Datapackage View 
+ * Add dropdown button in Datapackage View to group Collaborator actions
+ * Add text explanation why the Datapackage name cannot be changed
+
+## Day 23 (01/12/2020)
+**TODO**:
+ * Fix comments from Jen/Lilly
 
 ## Day 24 (02/12/2020)
 **TODO**:
@@ -257,17 +264,17 @@ Improved small things while testing it for the demo the day after.
  * Data package manage (https://carles.eu.pythonanywhere.com/management/datapackage/6bc547c9-c21c-48f2-8e9d-e7bab93f8f1d/edit/): have a link to add a collaborator
  * Exit Data Creator: it failed once (I've seen the uuid to be null)
  * Comments: would be nice to have a checkbox to say "Done!". There is an issue ticket to deal with TODO lists that would cover this
- * In https://carles.eu.pythonanywhere.com/datapackage/6bc547c9-c21c-48f2-8e9d-e7bab93f8f1d/ : text to "and then click on "Edit" to make changes to datapackage."
- * In https://carles.eu.pythonanywhere.com/management/ if clicking on Options -> Collaborator View : there is no way to go back (Carles note: this is the view of the collaborator, perhaps it should open in a new tab?)
+ * DONE! In https://carles.eu.pythonanywhere.com/datapackage/6bc547c9-c21c-48f2-8e9d-e7bab93f8f1d/ : text to "and then click on "Edit" to make changes to datapackage."
+ * DONE? (currently opening in a new tab/window) In https://carles.eu.pythonanywhere.com/management/ if clicking on Options -> Collaborator View : there is no way to go back (Carles note: this is the view of the collaborator, perhaps it should open in a new tab?)
  * Force dataset to have a name? (before creating it?)
  * If the dataset is completed: It's still possible to make changes after being published. Should this be this way?
- * In Progress -> In progress
- * In the left hand side bar it says "datamanager" (this is the user). Add "User:" in the line above so it's clear that this is not an option but the user
- * In the Edit view https://carles.eu.pythonanywhere.com/management/datapackage/6bc547c9-c21c-48f2-8e9d-e7bab93f8f1d/edit/ : it is not possible to change the name (it needs to be changed in the Data package creator). Add a help text saying "If you want to change the name, please edit the data package using Data Package Creator. See specification for the required format".
- * Datapackage breadcrumb: it goes to the collaborator list
+ * DONE! In Progress -> In progress
+ * DONE! In the left hand side bar it says "datamanager" (this is the user). Add "User:" in the line above so it's clear that this is not an option but the user
+ * DONE! In the Edit view https://carles.eu.pythonanywhere.com/management/datapackage/6bc547c9-c21c-48f2-8e9d-e7bab93f8f1d/edit/ : it is not possible to change the name (it needs to be changed in the Data package creator). Add a help text saying "If you want to change the name, please edit the data package using Data Package Creator. See specification for the required format".
+ * DONE! Datapackage breadcrumb: it goes to the collaborator list
  * In the Edit view like: https://carles.eu.pythonanywhere.com/management/datapackage/6bc547c9-c21c-48f2-8e9d-e7bab93f8f1d/edit/ add a "Cancel" button to go back. Check other Edit views if they miss a cancel button
  * On Datapackage detail (https://carles.eu.pythonanywhere.com/management/datapackage/6bc547c9-c21c-48f2-8e9d-e7bab93f8f1d/) have a link to collaborator view
- * For anything that it is a collaborator view: open in a new window. Add the "new window icon".
+ * DONE! For anything that it is a collaborator view: open in a new window. Add the "new window icon".
 
 From Carles:
 * DONE! In https://carles.eu.pythonanywhere.com/management/collaborator/list/ the left hand side panel doesn't ahve the "Collaborators" in black (and is the active section)
