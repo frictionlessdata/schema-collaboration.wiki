@@ -241,6 +241,9 @@ Improved small things while testing it for the demo the day after.
  * Add text explanation why the Datapackage name cannot be changed
  * Add "Cancel" button in the forms
  * Open link with a new tab + icon in the Collaborator form
+ * Add link to create a collaborator when managing the datapackage
+ * If the data manager clicks on private comments: make them private
+ * Make homepage 100% configurable (adding settings.HOMEPAGE_FILE and support for this in Docker)
 
 ## Day 23 (01/12/2020)
 **TODO**:
@@ -263,14 +266,11 @@ Improved small things while testing it for the demo the day after.
 
 *bugs*
  * Exit Data Creator: it failed once (I've seen the uuid to be null)
- * Private comment: clicking it "Private" doesn't make it Private
  
 *ideas*
  * Force dataset to have a name? (before creating it?)
- * Data package manage (https://carles.eu.pythonanywhere.com/management/datapackage/6bc547c9-c21c-48f2-8e9d-e7bab93f8f1d/edit/): have a link to add a collaborator
  * Comments: would be nice to have a checkbox to say "Done!". There is an issue ticket to deal with TODO lists that would cover this
  * If the dataset is completed: It's still possible to make changes after being published. Should this be this way?
- * On Datapackage detail (https://carles.eu.pythonanywhere.com/management/datapackage/6bc547c9-c21c-48f2-8e9d-e7bab93f8f1d/) have a link to collaborator view
 
 *FIXED*
  * DONE! In "Datapackage detail" (https://carles.eu.pythonanywhere.com/management/datapackage/6bc547c9-c21c-48f2-8e9d-e7bab93f8f1d/) or the main list: https://carles.eu.pythonanywhere.com/management/ use the date using ISO8601 instead of the default Django human format
@@ -284,6 +284,9 @@ Improved small things while testing it for the demo the day after.
  * DONE! Datapackage breadcrumb: it goes to the collaborator list
  * DONE! In the Edit view like: https://carles.eu.pythonanywhere.com/management/datapackage/6bc547c9-c21c-48f2-8e9d-e7bab93f8f1d/edit/ add a "Cancel" button to go back. Check other Edit views if they miss a cancel button
  * DONE! For anything that it is a collaborator view: open in a new window. Add the "new window icon".
+ * DONE! Data package manage (https://carles.eu.pythonanywhere.com/management/datapackage/6bc547c9-c21c-48f2-8e9d-e7bab93f8f1d/edit/): have a link to add a collaborator
+ * DONE! On Datapackage detail (https://carles.eu.pythonanywhere.com/management/datapackage/6bc547c9-c21c-48f2-8e9d-e7bab93f8f1d/) have a link to collaborator view
+ * DONE! Private comment: clicking it "Private" doesn't make it Private
 
 
 ## Carles's comments
