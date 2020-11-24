@@ -239,6 +239,8 @@ Improved small things while testing it for the demo the day after.
  * Add button to copy the collaborator's URL in the Datapackage View 
  * Add dropdown button in Datapackage View to group Collaborator actions
  * Add text explanation why the Datapackage name cannot be changed
+ * Add "Cancel" button in the forms
+ * Open link with a new tab + icon in the Collaborator form
 
 ## Day 23 (01/12/2020)
 **TODO**:
@@ -272,10 +274,16 @@ Improved small things while testing it for the demo the day after.
  * DONE! In the left hand side bar it says "datamanager" (this is the user). Add "User:" in the line above so it's clear that this is not an option but the user
  * DONE! In the Edit view https://carles.eu.pythonanywhere.com/management/datapackage/6bc547c9-c21c-48f2-8e9d-e7bab93f8f1d/edit/ : it is not possible to change the name (it needs to be changed in the Data package creator). Add a help text saying "If you want to change the name, please edit the data package using Data Package Creator. See specification for the required format".
  * DONE! Datapackage breadcrumb: it goes to the collaborator list
- * In the Edit view like: https://carles.eu.pythonanywhere.com/management/datapackage/6bc547c9-c21c-48f2-8e9d-e7bab93f8f1d/edit/ add a "Cancel" button to go back. Check other Edit views if they miss a cancel button
+ * DONE! In the Edit view like: https://carles.eu.pythonanywhere.com/management/datapackage/6bc547c9-c21c-48f2-8e9d-e7bab93f8f1d/edit/ add a "Cancel" button to go back. Check other Edit views if they miss a cancel button
  * On Datapackage detail (https://carles.eu.pythonanywhere.com/management/datapackage/6bc547c9-c21c-48f2-8e9d-e7bab93f8f1d/) have a link to collaborator view
  * DONE! For anything that it is a collaborator view: open in a new window. Add the "new window icon".
 
-From Carles:
-* DONE! In https://carles.eu.pythonanywhere.com/management/collaborator/list/ the left hand side panel doesn't ahve the "Collaborators" in black (and is the active section)
+
+## Carles's comments
+ * DONE! In https://carles.eu.pythonanywhere.com/management/collaborator/list/ the left hand side panel doesn't ahve the "Collaborators" in black (and is the active section)
+
+## Lilly's comments
+ * Datapackage creator ended up with uuid=null . This failed the "Exit"
+ * Login as manager, create a new package: manager should be added a Collaborator
+ * Collaborator List Page + Collaborator Datapackage Detail: there is no side bar/top bar
 
