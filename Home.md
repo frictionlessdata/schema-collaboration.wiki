@@ -247,6 +247,7 @@ Improved small things while testing it for the demo the day after.
 
 ## Day 23 (01/12/2020)
 **TODO**:
+ * Reported bugs to Datapackage creator
  * Fix comments from Jen/Lilly
 
 ## Day 24 (02/12/2020)
@@ -259,10 +260,10 @@ Improved small things while testing it for the demo the day after.
 
 ## Jen's comments
 *for Datapackage creator*
- * In the Data Package Creator: delete "Name" from the Metadata (left hand side panel). Click on "Validate". It says "Data package is valid!" but the Name is a required field. Same with other required fields
- * In the Data Package Creator: the button "Exit package creator" is not obvious. Perhaps it should say "Manage data package" or "Go to..."
- * In the Data Package Creator: should be possible to add more authors (there is a GitHub issue for this) (with their role, etc.)
- * Validate data package names: names of datapackage should only have some characters but the Data Package creator allows any characters (see specs)
+ * Reported! #278 In the Data Package Creator: delete "Name" from the Metadata (left hand side panel). Click on "Validate". It says "Data package is valid!" but the Name is a required field. Same with other required fields
+ * Reported! In the Data Package Creator: the button "Exit package creator" is not obvious. Perhaps it should say "Manage data package" or "Go to..."
+ * Reported! It was reported in #267 In the Data Package Creator: should be possible to add more authors (there is a GitHub issue for this) (with their role, etc.)
+ * Reported! Covered by #279 Validate data package names: names of datapackage should only have some characters but the Data Package creator allows any characters (see specs)
 
 *bugs*
  * Exit Data Creator: it failed once (I've seen the uuid to be null)
