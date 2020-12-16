@@ -248,7 +248,8 @@ Improved small things while testing it for the demo the day after.
 ## Day 23 (01/12/2020)
 **TODO**:
  * Reported bugs to Datapackage creator
- * Fix comments from Jen/Lilly
+ * Fixed clicking "Exit to Datapackage creator" returning a 404 (if coming from management view of Datapackage)
+ * Improved "Frictionless" icon (was too big for some of the buttons that was inside)
 
 ## Day 24 (02/12/2020)
 **TODO**:
@@ -257,6 +258,11 @@ Improved small things while testing it for the demo the day after.
 **TODO:**
  * Anything from https://github.com/frictionlessdata/schema-collaboration/issues/
  * After Lilly and/or Jen use the system: fix usability issues
+
+## End of tool fund
+The schema-collaboration under the umbrella of the tool fund is finished. The final blog post will be published in January and I'll link it from here.
+
+From now on I'll not update this page (as it was intended to keep communication between parts of Frictionless data). Please get in touch (GitHub issues, Discord, email) for any questions or problems with the schema-collaboration: updates will be done.
 
 ## Jen's comments
 *for Datapackage creator*
@@ -294,7 +300,7 @@ Improved small things while testing it for the demo the day after.
  * DONE! In https://carles.eu.pythonanywhere.com/management/collaborator/list/ the left hand side panel doesn't ahve the "Collaborators" in black (and is the active section)
 
 ## Lilly's comments
- * Datapackage creator ended up with uuid=null . This failed the "Exit"
- * Login as manager, create a new package: manager should be added a Collaborator
- * Collaborator List Page + Collaborator Datapackage Detail: there is no side bar/top bar
+ * DONE! Datapackage creator ended up with uuid=null . This failed the "Exit"
+ * DONE! Login as manager, create a new package: manager should be added a Collaborator
+ * "Fixed" via icons indicating that the user is moving out: Collaborator List Page + Collaborator Datapackage Detail: there is no side bar/top bar
 
